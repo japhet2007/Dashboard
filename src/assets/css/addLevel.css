@@ -1,0 +1,25 @@
+:root {
+  --dark: #272626;
+  --primary-color: rgba(27, 44, 66, 0.753);
+  --bg-primary: rgba(13, 9, 248, 0.753);
+  --primary-rgb: 25, 120, 245;
+  --white: #fff;
+  --gradient: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  --gradient-soft:linear-gradient(135deg, #0a2ae2b2 0%, #0707c5cc 100%);
+  --gradient-white: linear-gradient(135deg, #7156ec 0%, #f5f6fa 100%);
+  --green: #28a745;
+  --wheat: rgb(243, 237, 226);
+  --warning: rgb(115, 146, 4);
+}
+.btn-primary{
+    background: var(--gradient);
+}
+.bg-primary{
+    background: var(--gradient);
+}
+.form-control:focus{
+    box-shadow: none;
+}
+.form-select:focus{
+    box-shadow: none;
+}

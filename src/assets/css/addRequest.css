@@ -1,0 +1,360 @@
+:root {
+  --dark: #272626;
+  --primary-color: rgba(27, 44, 66, 0.753);
+  --bg-primary: rgba(13, 9, 248, 0.753);
+  --primary-rgb: 25, 120, 245;
+  --white: #fff;
+  --gradient: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  --gradient-soft:linear-gradient(135deg, #0a2ae2b2 0%, #0707c5cc 100%);
+  --gradient-white: linear-gradient(135deg, #7156ec 0%, #f5f6fa 100%);
+  --green: #28a745;
+  --wheat: rgb(243, 237, 226);
+  --warning: rgb(115, 146, 4);
+}
+
+.bg-primary{
+  background: var(--bg-primary);
+}
+.bg-primary:hover{
+  background: var(--bg-primary);
+}
+.icon-wrapper {
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
+  display: flex;
+  color: var(--gradient);
+  align-items: center;
+  justify-content: center;
+}
+
+.label-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  margin-right: 12px;
+}
+.text-ciel{
+  
+  color: var(--gradient);
+}
+.label-icon {
+  background: var(--gradient);
+  color: var(--white);
+}
+
+/* Upload Cards */
+.upload-card {
+  border: 2px solid var(--white);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background: var(--white);
+}
+
+.upload-card.uploaded {
+  border-color: var(--green);
+  background: var(--wheat);
+}
+
+.upload-card-header {
+  padding: 1rem;
+  background: var(--white);
+  border-bottom: 1px solid var(--white);
+}
+
+.file-icon {
+  width: 36px;
+  height: 36px;
+  background: var(--gradient);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+}
+
+.upload-card-body {
+  padding: 0;
+}
+
+.file-input-hidden {
+  display: none;
+}
+
+.upload-zone {
+  display: block;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 0;
+  margin: 0;
+}
+
+.upload-zone:hover {
+  background: var(--wheat);
+}
+
+.upload-zone.has-file {
+  background: var(--wheat);
+}
+
+.upload-placeholder .upload-icon {
+  color: var(--gradient);
+}
+
+.file-preview {
+  padding: 1rem 0;
+}
+
+.file-preview-icon {
+  font-size: 2.5rem;
+}
+
+/* Mode Cards */
+.mode-card {
+  background: var(--white);
+  border: 3px solid var(--wheat);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  height: 100%;
+}
+
+.mode-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 10px var(--wheat);
+}
+
+.mode-card.active {
+  border: 0;
+  /* border-color: rgba(25, 120, 245, 0.753); */
+  background: var(--gradient-soft);
+  box-shadow: 0 3px 5px var(--gradient-soft);
+  color: #fff;
+}
+
+.mode-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  background: var(--gradient-soft);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 2rem;
+  transition: all 0.3s ease;
+}
+
+.mode-card.active .mode-icon {
+  transform: scale(1.1);
+}
+
+.mode-title {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.mode-description {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+.mode-check {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 32px;
+  height: 32px;
+  background: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 1.2rem;
+}
+
+/* Upload Zone Main */
+.upload-zone-main {
+  border: 3px dashed var(--wheat);
+  border-radius: 20px;
+  padding: 3rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: var(--wheat);
+}
+
+.upload-zone-main:hover {
+  border-color: var(--gradient);
+  background: rgba(25, 120, 245, 0.05);
+}
+
+.upload-zone-main.has-file {
+  border-color: var(--green);
+  border-style: solid;
+  background: var(--wheat);
+}
+
+.upload-main-icon {
+  font-size: 4rem;
+  color: var(--gradient);
+}
+
+.file-preview-main-icon {
+  font-size: 5rem;
+}
+
+/* Urgency Cards */
+.urgency-card {
+  background: var(--white);
+  border: 3px solid var(--wheat);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  height: 100%;
+}
+
+.urgency-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px var(--dark);
+}
+
+.urgency-card.active {
+  border-color: currentColor;
+  box-shadow: 0 10px 30px var(--dark);
+}
+
+.urgency-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.urgency-title {
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 0.5rem;
+}
+
+.urgency-description {
+  color: var(--dark);
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+.urgency-check {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 32px;
+  height: 32px;
+  background: currentColor;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 1.2rem;
+}
+
+/* Form Controls */
+.form-select,
+.form-control {
+  border-radius: 12px;
+  border: 2px solid var(--wheat);
+  transition: all 0.3s ease;
+}
+
+.form-select:focus,
+.form-control:focus {
+  border-color: var(--gradient-soft);
+  box-shadow: 0 0 0 0.25rem var(--dark);
+}
+
+.input-group-text {
+  border-radius: 12px 0 0 12px;
+  border: 2px solid var(--wheat);
+  border-right: 0;
+}
+
+.input-group .form-control {
+  border-radius: 0 12px 12px 0;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--gradient);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: var(--gradient-soft);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #28a745, #20c997);
+  border: none;
+}
+
+.btn-success:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px var(--dark);
+}
+
+.btn-success:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Progress Bar */
+.progress {
+  border-radius: 10px;
+  background: var(--wheat);
+}
+
+.progress-bar {
+  border-radius: 10px;
+}
+
+.text-ciel .progress-bar,
+.badge.text-ciel {
+  background: var(--gradient) !important;
+}
+
+/* Badges */
+.badge {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.badge.text-ciel {
+  background: var(--gradient);
+}
+
+/* Alert Info */
+.alert-info {
+  background: var(--gradient);
+  color: var(--white);
+  border: 1px solid var(--dark);
+}

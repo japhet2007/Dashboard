@@ -1,0 +1,44 @@
+.multiselect {
+  background-color: whitesmoke;
+  border-radius: 12px;
+  border: 2px solid #e9ecef;
+}
+
+.multiselect:focus-within {
+  border-color: rgba(25, 120, 245, 0.75);
+  box-shadow: 0 0 0 0.25rem rgba(25, 120, 245, 0.15);
+}
+
+.bg-blue {
+  background-color: #1978f5;
+}
+
+.upload-photo-wrapper {
+  border: 2px dashed #cbd5e0;
+  padding: 2rem;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.upload-photo-wrapper:hover {
+  background: #f7faff;
+}
+
+.uploaded-preview img {
+  max-height: 150px;
+  border-radius: 10px;
+}
+
+.password-strength {
+  height: 6px;
+  background: #e9ecef;
+  border-radius: 6px;
+  margin-top: 0.25rem;
+}
+
+.strength-bar {
+  height: 100%;
+  border-radius: 6px;
+  transition: width 0.3s;
+}

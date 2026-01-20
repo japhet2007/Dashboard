@@ -1,0 +1,104 @@
+.custom-navbar {
+  height: 70px;
+  z-index: 1100;
+}
+
+/* Hamburger */
+.sidebar-burger {
+  border: none;
+  background: #f1f3ff;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  color: #0d6efd;
+  cursor: pointer;
+}
+
+/* Recherche */
+.search-box {
+  position: relative;
+  max-width: 400px;
+  width: 100%;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 8px 15px 8px 40px;
+  border-radius: 20px;
+  border: none;
+  background: #f1f3f9;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+/* Badge notification */
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  font-size: 0.65rem;
+}
+
+/* Dropdown positionné absolument */
+.dropdown-menu.show {
+  display: block;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 220px;
+  z-index: 1200;
+  animation: fadeSlide 0.25s ease;
+}
+
+/* Notifications spécifiques */
+.notification-dropdown {
+  max-height: 480px;
+  overflow-y: auto;
+  width: 360px;
+}
+
+.notification-dropdown::-webkit-scrollbar {
+  width: 6px;
+}
+
+.notification-dropdown::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.notification-dropdown::-webkit-scrollbar-thumb {
+  background: rgba(13, 110, 253, 0.3);
+  border-radius: 10px;
+}
+
+.notification-dropdown::-webkit-scrollbar-thumb:hover {
+  background: rgba(13, 110, 253, 0.6);
+}
+
+/* Animation apparition */
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 991px) {
+  .search-box {
+    display: none;
+  }
+  .brand-text,
+  .username {
+    display: none;
+  }
+}

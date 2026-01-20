@@ -1,0 +1,28 @@
+:root {
+  --blue: rgba(1, 19, 43, 0.753);
+  --bg-primary: #500427;
+  --black: #130f0f;
+  --gray: #363636;
+  --test: rgb(248, 232, 6);
+  --blue-ciel: #2d0133c7;
+}
+
+.bg-blue {
+  background-color: var(--blue);
+}
+.bg-gray {
+  background-color: whitesmoke;
+}
+.bg-blk {
+  background: var(--gray);
+}
+.bg-primary{
+  background-color: var(--bg-primary);
+}
+.bg-ciel{
+  background-color: var(--blue-ciel);
+}
+
+.text-ciel{
+  color: var(--blue-ciel);
+}

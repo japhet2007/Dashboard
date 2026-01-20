@@ -1,0 +1,95 @@
+.dashboard-card {
+  border-radius: 12px;
+  border: 1px solid #dee2e6;
+}
+
+.dashboard-card-header {
+  background-color: #0d6efd; /* Bleu primaire */
+  color: #ffffff;
+  font-weight: 600;
+  border-bottom: none; /* Supprimer la bordure du header */
+  border-radius: 12px 12px 0 0; /* Coins arrondis en haut */
+  padding: 1.2rem 1.5rem; /* Augmenter le padding */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-card-header .badge {
+  background-color: rgba(255, 255, 255, 0.2); /* Badge plus discret */
+  color: #ffffff;
+  font-size: 0.85rem;
+  padding: 0.4em 0.7em;
+}
+
+.table {
+  margin-bottom: 0; /* Supprimer la marge inférieure par défaut */
+}
+
+.table thead th {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: #6c757d;
+  background-color: #f8f9fa; /* Fond légèrement gris pour l'en-tête */
+  border-bottom: 1px solid #e9ecef;
+  padding: 1rem 1.5rem; /* Augmenter le padding */
+}
+
+.table tbody tr {
+  transition: background-color 0.2s ease-in-out;
+}
+
+.table tbody tr:hover {
+  background-color: #e9f2ff; /* Bleu très clair au survol */
+}
+
+.table tbody td {
+  padding: 1rem 1.5rem; /* Augmenter le padding des cellules */
+  vertical-align: middle; /* Centrer verticalement le contenu */
+  border-top: 1px solid #e9ecef;
+}
+
+.table tbody tr:first-child td {
+  border-top: none; /* Pas de bordure supérieure pour la première ligne */
+}
+
+.table .fw-semibold {
+  font-weight: 60;
+}
+
+.dashboard-card-header {
+  background-color: #e7f1ff;
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+.table thead th {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: #6c757d;
+}
+
+.table tbody tr:hover {
+  background-color: #f5f9ff;
+}
+
+.dashboard-title {
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+.breadcrumb {
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
+}
+
+.breadcrumb-item a {
+  color: #0d6efd;
+  font-weight: 500;
+}
+
+.breadcrumb-item.active {
+  color: #1f2937;
+  font-weight: 500;
+}
